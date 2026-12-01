@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you reference this study or its software, please cite the manuscript below."
+title: "CRA-FI: Exact sequential fault isolation under continuous fault-severity uncertainty"
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"
+authors:
+  - family-names: Sun
+    given-names: Yiming
+  - family-names: Wang
+    given-names: Chunyan
+repository-code: "https://github.com/sming7761-commits/CRA-FI"
+abstract: "Continuous-severity set-valued fault isolation using complete rank atoms and shared-history input-aware rank evidence."
+keywords:
+  - fault isolation
+  - rank statistics
+  - sequential inference
+  - parameter uncertainty
+preferred-citation:
+  type: unpublished
+  title: "Exact sequential fault isolation under continuous fault-severity uncertainty"
+  authors:
+    - family-names: Sun
+      given-names: Yiming
+    - family-names: Wang
+      given-names: Chunyan
+  year: 2026
+  notes: "Manuscript prepared for submission; no publication DOI has been assigned."

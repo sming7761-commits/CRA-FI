@@ -1,0 +1,10 @@
+\begin{table}[!htbp]\centering\small
+\caption{Time and computational cost in the Gaussian and $t_5$ main conditions (1,280 episodes per method). The time score assigns 320 observations to every episode without a correct singleton. Correct-time medians describe successful cases only. Rank-method timings sum candidate updates through the first decision and exclude common-prefix continuation; GLR timings cover its analytic interval solver. These are local elapsed-time measurements.}\label{tab:cost}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{lrrrr}\toprule
+Method & \shortstack{Update/solver\\time (ms)} & \shortstack{Correct-time\\median} & \shortstack{Mean time\\score} & \shortstack{Median cell\\updates}\\\midrule
+CRA-FI & 75.66 & 150 & 253.5 & 2,330,601\\
+Grid9 & 3.05 & 144.5 & 246.7 & 2,026\\
+Grid65 & 2.93 & 147.5 & 252.7 & 13,854\\
+Plug-in & 2.10 & 149 & 243.2 & 589\\
+Gaussian GLR & 9.72 & 114 & 211.3 & --\\
+\bottomrule\end{tabular}\end{table}

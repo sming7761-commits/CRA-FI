@@ -1,0 +1,25 @@
+{
+  "alpha": 0.05,
+  "threshold": 20,
+  "mixture": [
+    0.5,
+    0.5
+  ],
+  "T": 320,
+  "existing_episodes": 2112,
+  "confirmation_reps": 32,
+  "confirmation_amplitudes": {
+    "B": -0.973,
+    "G": 0.643
+  },
+  "confirmation_seed_base": 202612010,
+  "confirmation_episodes": 192,
+  "original_sha256": "e4fbed25d64b7a49cfd9e48fcb418c89a13443b467c92213b5739615512af68e",
+  "joint_sha256": "5ebc0c22abf5806ab5a6d8d64dccd7e835397981a534cd5ea903f38febc0e0eb",
+  "common_prefix": "All candidate processes continue to T; deployed decisions/costs freeze at first singleton or empty set",
+  "plugin": "32 online samples fit severity; no ranks from prefix enter evidence; testing restarts at local clock zero",
+  "gaussian_glr": "Original finite-horizon Gaussian-null thresholds reused; quadratic continuous-domain intersections",
+  "set_membership_mismatches": 0,
+  "seconds": 302.0838096002117,
+  "omission_events": 1143
+}
