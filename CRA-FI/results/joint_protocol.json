@@ -1,0 +1,30 @@
+{
+  "source": "episodes.csv",
+  "source_sha256": "e4fbed25d64b7a49cfd9e48fcb418c89a13443b467c92213b5739615512af68e",
+  "episodes": 2112,
+  "T": 320,
+  "alpha": 0.05,
+  "threshold": 20,
+  "mixture_weights": [
+    0.5,
+    0.5
+  ],
+  "new_methods": [
+    "CRA_Pooled",
+    "CRA_InputAware"
+  ],
+  "old_results_reused": [
+    "CRA",
+    "Gaussian_GLR_set"
+  ],
+  "input_encoding": "lowest scheduled level -1; higher level +1; constant input -1",
+  "center": "shared sum of RAW h over all preceding online ranks / (N+t)",
+  "contrast": "q_t times centered raw-rank feature; q not included in center history",
+  "checks": {
+    "comparisons": 352,
+    "max_float_error": 1.7763568394002505e-15,
+    "conditional_multiplier_identity": "exact rational",
+    "old_suite_rerun": false
+  },
+  "parameter_search": false
+}

@@ -1,0 +1,89 @@
+{
+  "existing": {
+    "CRA_InputAware": {
+      "correct": 830,
+      "wrong": 11,
+      "ambiguous": 1270,
+      "empty": 1,
+      "true_excluded": 19
+    },
+    "Grid9_InputAware": {
+      "correct": 900,
+      "wrong": 10,
+      "ambiguous": 1199,
+      "empty": 3,
+      "true_excluded": 20
+    },
+    "Grid65_InputAware": {
+      "correct": 836,
+      "wrong": 10,
+      "ambiguous": 1263,
+      "empty": 3,
+      "true_excluded": 20
+    },
+    "Plugin_InputAware": {
+      "correct": 969,
+      "wrong": 96,
+      "ambiguous": 1028,
+      "empty": 19,
+      "true_excluded": 121
+    },
+    "Gaussian_GLR_set": {
+      "correct": 1142,
+      "wrong": 16,
+      "ambiguous": 935,
+      "empty": 19,
+      "true_excluded": 40
+    }
+  },
+  "confirmation": {
+    "CRA_InputAware": {
+      "correct": 112,
+      "wrong": 1,
+      "ambiguous": 79,
+      "empty": 0,
+      "true_excluded": 1
+    },
+    "Grid9_InputAware": {
+      "correct": 118,
+      "wrong": 1,
+      "ambiguous": 73,
+      "empty": 0,
+      "true_excluded": 1
+    },
+    "Grid65_InputAware": {
+      "correct": 113,
+      "wrong": 1,
+      "ambiguous": 78,
+      "empty": 0,
+      "true_excluded": 1
+    },
+    "Plugin_InputAware": {
+      "correct": 125,
+      "wrong": 6,
+      "ambiguous": 60,
+      "empty": 1,
+      "true_excluded": 7
+    },
+    "Gaussian_GLR_set": {
+      "correct": 149,
+      "wrong": 3,
+      "ambiguous": 40,
+      "empty": 0,
+      "true_excluded": 3
+    }
+  },
+  "episodes": 2304,
+  "grid_omissions": {
+    "Grid9_InputAware": {
+      "class_prefix_events": 809,
+      "episodes": 807,
+      "true_class_events": 3
+    },
+    "Grid65_InputAware": {
+      "class_prefix_events": 317,
+      "episodes": 317,
+      "true_class_events": 1
+    }
+  }
+}
